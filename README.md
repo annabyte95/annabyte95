@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Hanna! 👋
 
-<!--
-**annabyte95/annabyte95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Front-end Developer student at Medieinstitutet in Stockholm, Sweden.
 
-Here are some ideas to get you started:
+I enjoy building responsive, user-friendly websites and turning design ideas into functional web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🎓 Studying Front-end Development at Medieinstitutet
+- 💻 Exploring modern front-end technologies and frameworks
+- 🤝 Experienced in teamwork and agile project collaboration
+- 🔍 Looking for a LIA internship in Front-end Development
+
+## Technologies & Tools
+
+- HTML5, CSS3
+- JavaScript, TypeScript
+- Git, GitHub
+- REST APIs, Axios
+- Figma, Responsive Web Design
+- Scrum, Trello
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/hanna-maksymiuk-b26451385/)
